@@ -1,8 +1,9 @@
 module github.com/dmundt/stashdir
 
-go 1.21
+go 1.25.0
 
 retract v1.0.1 // Published accidentally.
+
 retract v0.2.0 // Published accidentally.
 
 require (
@@ -17,5 +18,5 @@ require (
 	github.com/mgutz/ansi v0.0.0-20170206155736-9520e82c474b // indirect
 	golang.org/x/sys v0.0.0-20220722155257-8c9f86f7a55f // indirect
 	golang.org/x/term v0.0.0-20210927222741-03fcf44c2211 // indirect
-	golang.org/x/text v0.4.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
